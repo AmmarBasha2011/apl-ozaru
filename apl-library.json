@@ -1,0 +1,20 @@
+{
+  "name": "ozaru",
+  "package": "ozaru",
+  "version": "1.0.0",
+  "title": "مكتبة ozaru للغة APL",
+  "description": "مكتبة ozaru للغة APL. كلمات عربية للغة APL تلف حزمة ozaru.",
+  "entry": "ozaru_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ozaru"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ozaru"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ozaru"
+}
